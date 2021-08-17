@@ -119,3 +119,5 @@ test += 'titles.sort(key=prepared_ratio)\n'
 print_result_from_timeit(test,
                          common_setup + basic_setup,
                          number=100)
+
+# updated 2021-08-17T16:35:22
